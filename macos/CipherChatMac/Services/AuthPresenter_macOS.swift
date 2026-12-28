@@ -1,1 +1,21 @@
-aW1wb3J0IEFwcEtpdAppbXBvcnQgR29vZ2xlU2lnbkluCgpATWFpbkFjdG9yCmVudW0gUGxhdGZvcm1BdXRoUHJlc2VudGVyIHsKICAgIHN0YXRpYyBmdW5jIHNpZ25JbldpdGhHb29nbGUoY2xpZW50SUQ6IFN0cmluZywgc2VydmVyQ2xpZW50SUQ6IFN0cmluZz8gPSBuaWwpIGFzeW5jIHRocm93cyAtPiBHSURTaWduSW5SZXN1bHQgewogICAgICAgIGd1YXJkIGxldCBwcmVzZW50aW5nV2luZG93ID0gTlNBcHBsaWNhdGlvbi5zaGFyZWQua2V5V2luZG93CiAgICAgICAgICAgICAgICA/PyBOU0FwcGxpY2F0aW9uLnNoYXJlZC5tYWluV2luZG93CiAgICAgICAgICAgICAgICA/PyBOU0FwcGxpY2F0aW9uLnNoYXJlZC53aW5kb3dzLmZpcnN0IGVsc2UgewogICAgICAgICAgICB0aHJvdyBOU0Vycm9yKAogICAgICAgICAgICAgICAgZG9tYWluOiAiQ2lwaGVyQ2hhdEF1dGgiLAogICAgICAgICAgICAgICAgY29kZTogLTIsCiAgICAgICAgICAgICAgICB1c2VySW5mbzogW05TTG9jYWxpemVkRGVzY3JpcHRpb25LZXk6ICJVbmFibGUgdG8gZmluZCBhbiBhY3RpdmUgbWFjT1Mgd2luZG93IGZvciBHb29nbGUgU2lnbi1Jbi4iXQogICAgICAgICAgICApCiAgICAgICAgfQoKICAgICAgICBHSURTaWduSW4uc2hhcmVkSW5zdGFuY2UuY29uZmlndXJhdGlvbiA9IEdJRENvbmZpZ3VyYXRpb24oY2xpZW50SUQ6IGNsaWVudElELCBzZXJ2ZXJDbGllbnRJRDogc2VydmVyQ2xpZW50SUQpCiAgICAgICAgcmV0dXJuIHRyeSBhd2FpdCBHSURTaWduSW4uc2hhcmVkSW5zdGFuY2Uuc2lnbkluKHdpdGhQcmVzZW50aW5nOiBwcmVzZW50aW5nV2luZG93KQogICAgfQp9Cg==
+import AppKit
+import GoogleSignIn
+
+@MainActor
+enum PlatformAuthPresenter {
+    static func signInWithGoogle(clientID: String, serverClientID: String? = nil) async throws -> GIDSignInResult {
+        guard let presentingWindow = NSApplication.shared.keyWindow
+                ?? NSApplication.shared.mainWindow
+                ?? NSApplication.shared.windows.first else {
+            throw NSError(
+                domain: "CipherChatAuth",
+                code: -2,
+                userInfo: [NSLocalizedDescriptionKey: "Unable to find an active macOS window for Google Sign-In."]
+            )
+        }
+
+        GIDSignIn.sharedInstance.configuration = GIDConfiguration(clientID: clientID, serverClientID: serverClientID)
+        return try await GIDSignIn.sharedInstance.signIn(withPresenting: presentingWindow)
+    }
+}
+

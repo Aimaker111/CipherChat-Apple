@@ -1,1 +1,168 @@
-aW1wb3J0IEZvdW5kYXRpb24KaW1wb3J0IEZpcmViYXNlQXV0aAppbXBvcnQgRmlyZWJhc2VDb3JlCmltcG9ydCBGaXJlYmFzZUZpcmVzdG9yZQppbXBvcnQgR29vZ2xlU2lnbkluCgplbnVtIEZpcmVzdG9yZVByb3ZpZGVyIHsKICAgIHN0YXRpYyB2YXIgZGI6IEZpcmVzdG9yZSB7CiAgICAgICAgcHJlY29uZGl0aW9uKEFwcENvbmZpZy5pc1ZhbGlkTmFtZWREYXRhYmFzZUlkKCksICJJbnZhbGlkIEZpcmVzdG9yZSBuYW1lZCBkYXRhYmFzZSBJRCBpbiBBcHBDb25maWcuIikKICAgICAgICByZXR1cm4gRmlyZXN0b3JlLmZpcmVzdG9yZShkYXRhYmFzZTogQXBwQ29uZmlnLmZpcmVzdG9yZURhdGFiYXNlSWQpCiAgICB9Cn0KCkBNYWluQWN0b3IKZmluYWwgY2xhc3MgQXV0aFNlcnZpY2UgewogICAgcHJpdmF0ZSBsYXp5IHZhciBhdXRoOiBBdXRoID0gQXV0aC5hdXRoKCkKICAgIHByaXZhdGUgbGF6eSB2YXIgZGI6IEZpcmVzdG9yZSA9IEZpcmVzdG9yZVByb3ZpZGVyLmRiCgogICAgdmFyIGN1cnJlbnRVc2VyOiBVc2VyPyB7IGF1dGguY3VycmVudFVzZXIgfQoKICAgIGZ1bmMgc2lnbkluV2l0aEdvb2dsZSgpIGFzeW5jIHRocm93cyAtPiBVc2VyIHsKICAgICAgICBndWFyZCBsZXQgY2xpZW50SUQgPSBGaXJlYmFzZUFwcC5hcHAoKT8ub3B0aW9ucy5jbGllbnRJRCwKICAgICAgICAgICAgICAhY2xpZW50SUQuaXNFbXB0eSwKICAgICAgICAgICAgICAhY2xpZW50SUQuY29udGFpbnMoIlJFUExBQ0VfV0lUSCIpIGVsc2UgewogICAgICAgICAgICB0aHJvdyBOU0Vycm9yKAogICAgICAgICAgICAgICAgZG9tYWluOiAiQ2lwaGVyQ2hhdEF1dGgiLAogICAgICAgICAgICAgICAgY29kZTogLTEsCiAgICAgICAgICAgICAgICB1c2VySW5mbzogW05TTG9jYWxpemVkRGVzY3JpcHRpb25LZXk6ICJHb29nbGUgU2lnbi1JbiBpcyBub3QgY29uZmlndXJlZC4gQWRkIHlvdXIgcmVhbCBHb29nbGVTZXJ2aWNlLUluZm8ucGxpc3QuIl0KICAgICAgICAgICAgKQogICAgICAgIH0KICAgICAgICBsZXQgZXhwZWN0ZWRTY2hlbWUgPSBjbGllbnRJRC5zcGxpdChzZXBhcmF0b3I6ICIuIikucmV2ZXJzZWQoKS5qb2luZWQoc2VwYXJhdG9yOiAiLiIpLmxvd2VyY2FzZWQoKQogICAgICAgIGxldCB1cmxUeXBlcyA9IEJ1bmRsZS5tYWluLm9iamVjdChmb3JJbmZvRGljdGlvbmFyeUtleTogIkNGQnVuZGxlVVJMVHlwZXMiKSBhcz8gW1tTdHJpbmc6IEFueV1dID8/IFtdCiAgICAgICAgbGV0IHNjaGVtZXMgPSB1cmxUeXBlcy5mbGF0TWFwIHsgJDBbIkNGQnVuZGxlVVJMU2NoZW1lcyJdIGFzPyBbU3RyaW5nXSA/PyBbXSB9Lm1hcCB7ICQwLmxvd2VyY2FzZWQoKSB9CiAgICAgICAgZ3VhcmQgc2NoZW1lcy5jb250YWlucyhleHBlY3RlZFNjaGVtZSkgZWxzZSB7CiAgICAgICAgICAgIHRocm93IE5TRXJyb3IoZG9tYWluOiAiQ2lwaGVyQ2hhdEF1dGgiLCBjb2RlOiAtNCwgdXNlckluZm86IFsKICAgICAgICAgICAgICAgIE5TTG9jYWxpemVkRGVzY3JpcHRpb25LZXk6ICJHb29nbGUgU2lnbi1JbiBpcyBtaXNzaW5nIGl0cyBjYWxsYmFjayBVUkwgc2NoZW1lLiBDaGVjayB0aGUgYXBwJ3MgSW5mby5wbGlzdCBjb25maWd1cmF0aW9uLiIKICAgICAgICAgICAgXSkKICAgICAgICB9CiAgICAgICAgbGV0IHNlcnZlckNsaWVudElEID0gKEJ1bmRsZS5tYWluLnVybChmb3JSZXNvdXJjZTogIkdvb2dsZVNlcnZpY2UtSW5mbyIsIHdpdGhFeHRlbnNpb246ICJwbGlzdCIpCiAgICAgICAgICAgIC5mbGF0TWFwIHsgTlNEaWN0aW9uYXJ5KGNvbnRlbnRzT2Y6ICQwKSB9P1siR0lEU2VydmVyQ2xpZW50SUQiXSBhcz8gU3RyaW5nKQogICAgICAgIGxldCByZXN1bHQgPSB0cnkgYXdhaXQgUGxhdGZvcm1BdXRoUHJlc2VudGVyLnNpZ25JbldpdGhHb29nbGUoY2xpZW50SUQ6IGNsaWVudElELCBzZXJ2ZXJDbGllbnRJRDogc2VydmVyQ2xpZW50SUQpCiAgICAgICAgZ3VhcmQgbGV0IGlkVG9rZW4gPSByZXN1bHQudXNlci5pZFRva2VuPy50b2tlblN0cmluZyBlbHNlIHsKICAgICAgICAgICAgdGhyb3cgTlNFcnJvcigKICAgICAgICAgICAgICAgIGRvbWFpbjogIkNpcGhlckNoYXRBdXRoIiwKICAgICAgICAgICAgICAgIGNvZGU6IC0zLAogICAgICAgICAgICAgICAgdXNlckluZm86IFtOU0xvY2FsaXplZERlc2NyaXB0aW9uS2V5OiAiR29vZ2xlIFNpZ24tSW4gZGlkIG5vdCByZXR1cm4gYSB2YWxpZCB0b2tlbi4iXQogICAgICAgICAgICApCiAgICAgICAgfQoKICAgICAgICBsZXQgY3JlZGVudGlhbCA9IEdvb2dsZUF1dGhQcm92aWRlci5jcmVkZW50aWFsKAogICAgICAgICAgICB3aXRoSURUb2tlbjogaWRUb2tlbiwKICAgICAgICAgICAgYWNjZXNzVG9rZW46IHJlc3VsdC51c2VyLmFjY2Vzc1Rva2VuLnRva2VuU3RyaW5nCiAgICAgICAgKQogICAgICAgIGxldCBhdXRoUmVzdWx0ID0gdHJ5IGF3YWl0IGF1dGguc2lnbkluKHdpdGg6IGNyZWRlbnRpYWwpCiAgICAgICAgcmV0dXJuIGF1dGhSZXN1bHQudXNlcgogICAgfQoKICAgIC8vLyBDaGVja3Mgc2VydmVyLXNpZGUgYmFuIHN0YXR1cyBGSVJTVCwgaW5pdGlhbGl6ZXMgS2V5Y2hhaW4ga2V5IHNhZmVseSwKICAgIC8vLyBhbmQgc2lnbnMgb3V0IGNsZWFubHkgaWYgYW55IHN0ZXAgZmFpbHMgc28gQXV0aCBuZXZlciBzdGF5cyBzdGFsZS4KICAgIGZ1bmMgZW5zdXJlVXNlclByb2ZpbGVBbmRLZXlzKGZvciB1c2VyOiBVc2VyKSBhc3luYyB0aHJvd3MgLT4gVXNlclByb2ZpbGUgewogICAgICAgIGxldCB1aWQgPSB1c2VyLnVpZAogICAgICAgIGxldCB1c2VyUmVmID0gZGIuY29sbGVjdGlvbihGaXJlc3RvcmVTY2hlbWEuQ29sbGVjdGlvbnMudXNlcnMpLmRvY3VtZW50KHVpZCkKICAgICAgICBsZXQgcHJpdmF0ZVJlZiA9IHVzZXJSZWYuY29sbGVjdGlvbihGaXJlc3RvcmVTY2hlbWEuQ29sbGVjdGlvbnMucHJpdmF0ZUluZm8pLmRvY3VtZW50KEZpcmVzdG9yZVNjaGVtYS5Eb2NzLnByaXZhdGVJbmZvKQogICAgICAgIGRvIHsKICAgICAgICAgICAgYXN5bmMgbGV0IGJhblJlYWQgPSBkYi5jb2xsZWN0aW9uKEZpcmVzdG9yZVNjaGVtYS5Db2xsZWN0aW9ucy5iYW5uZWRVc2VycykuZG9jdW1lbnQodWlkKS5nZXREb2N1bWVudCgpCiAgICAgICAgICAgIGFzeW5jIGxldCBwcm9maWxlUmVhZCA9IHVzZXJSZWYuZ2V0RG9jdW1lbnQoKQogICAgICAgICAgICBhc3luYyBsZXQgcHJpdmF0ZVJlYWQgPSBwcml2YXRlUmVmLmdldERvY3VtZW50KCkKICAgICAgICAgICAgbGV0IGJhblNuYXAgPSB0cnkgYXdhaXQgYmFuUmVhZAogICAgICAgICAgICBpZiBiYW5TbmFwLmV4aXN0cyB7CiAgICAgICAgICAgICAgICBsZXQgcmVhc29uID0gKHRyeT8gYmFuU25hcC5kYXRhKGFzOiBCYW5uZWRVc2VyLnNlbGYpKT8ucmVhc29uPy50cmltbWluZ0NoYXJhY3RlcnMoaW46IC53aGl0ZXNwYWNlc0FuZE5ld2xpbmVzKSA/PyAiIgogICAgICAgICAgICAgICAgbGV0IHN1ZmZpeCA9IHJlYXNvbi5pc0VtcHR5ID8gIiIgOiAiXG5cblJlYXNvbjogXChyZWFzb24pIgogICAgICAgICAgICAgICAgdGhyb3cgTlNFcnJvcihkb21haW46ICJDaXBoZXJDaGF0QmFuIiwgY29kZTogNDAzLCB1c2VySW5mbzogWwogICAgICAgICAgICAgICAgICAgIE5TTG9jYWxpemVkRGVzY3JpcHRpb25LZXk6ICJZb3VyIGFjY291bnQgaGFzIGJlZW4gc3VzcGVuZGVkIGJ5IGFuIGFkbWluaXN0cmF0b3IuXChzdWZmaXgpIgogICAgICAgICAgICAgICAgXSkKICAgICAgICAgICAgfQogICAgICAgICAgICBsZXQgKGV4aXN0aW5nLCBwcml2YXRlU25hcCkgPSB0cnkgYXdhaXQgKHByb2ZpbGVSZWFkLCBwcml2YXRlUmVhZCkKICAgICAgICAgICAgbGV0IHB1YmxpY0tleSA9IHRyeSBDcnlwdG9TZXJ2aWNlLnNoYXJlZC5nZXRPckNyZWF0ZVB1YmxpY0tleUJhc2U2NCh1aWQ6IHVpZCkKICAgICAgICAgICAgbGV0IHJhd05hbWUgPSB1c2VyLmRpc3BsYXlOYW1lPy50cmltbWluZ0NoYXJhY3RlcnMoaW46IC53aGl0ZXNwYWNlc0FuZE5ld2xpbmVzKSA/PyAiIgogICAgICAgICAgICBsZXQgbmFtZSA9IFN0cmluZygocmF3TmFtZS5pc0VtcHR5ID8gIkNpcGhlckNoYXQgVXNlciIgOiByYXdOYW1lKS5wcmVmaXgoRmlyZXN0b3JlU2NoZW1hLkxpbWl0cy5tYXhEaXNwbGF5TmFtZSkpCiAgICAgICAgICAgIGxldCBlbWFpbCA9IHVzZXIuZW1haWw/LnRyaW1taW5nQ2hhcmFjdGVycyhpbjogLndoaXRlc3BhY2VzQW5kTmV3bGluZXMpID8/ICIiCiAgICAgICAgICAgIGlmIGV4aXN0aW5nLmV4aXN0cywKICAgICAgICAgICAgICAgdmFyIHByb2ZpbGUgPSB0cnk/IGV4aXN0aW5nLmRhdGEoYXM6IFVzZXJQcm9maWxlLnNlbGYpLAogICAgICAgICAgICAgICBwcm9maWxlLnZlcmlmaWVkLCBwcm9maWxlLnB1YmxpY0tleUJhc2U2NCA9PSBwdWJsaWNLZXksCiAgICAgICAgICAgICAgIChlbWFpbC5pc0VtcHR5IHx8IChwcml2YXRlU25hcC5nZXQoRmlyZXN0b3JlU2NoZW1hLkZpZWxkcy5lbWFpbCkgYXM/IFN0cmluZykgPT0gZW1haWwpLAogICAgICAgICAgICAgICAoZW1haWwuaXNFbXB0eSB8fCBwcm9maWxlLmVtYWlsSGFzaCA9PSBDcnlwdG9TZXJ2aWNlLmVtYWlsU0hBMjU2KGVtYWlsKSkgewogICAgICAgICAgICAgICAgaWYgcHJvZmlsZS51aWQuaXNFbXB0eSB7IHByb2ZpbGUudWlkID0gdWlkIH0KICAgICAgICAgICAgICAgIFRhc2sgeyBhd2FpdCBzZWxmLnNldE9ubGluZSh0cnVlLCB1aWQ6IHVpZCkgfQogICAgICAgICAgICAgICAgcmV0dXJuIHByb2ZpbGUKICAgICAgICAgICAgfQogICAgICAgICAgICB2YXIgcHJvZmlsZURhdGE6IFtTdHJpbmc6IEFueV0gPSBbCiAgICAgICAgICAgICAgICBGaXJlc3RvcmVTY2hlbWEuRmllbGRzLnZlcmlmaWVkOiB0cnVlLAogICAgICAgICAgICAgICAgRmlyZXN0b3JlU2NoZW1hLkZpZWxkcy5pc09ubGluZTogdHJ1ZSwKICAgICAgICAgICAgICAgIEZpcmVzdG9yZVNjaGVtYS5GaWVsZHMubGFzdFNlZW5BdDogRmllbGRWYWx1ZS5zZXJ2ZXJUaW1lc3RhbXAoKSwKICAgICAgICAgICAgICAgIEZpcmVzdG9yZVNjaGVtYS5GaWVsZHMudXBkYXRlZEF0OiBGaWVsZFZhbHVlLnNlcnZlclRpbWVzdGFtcCgpLAogICAgICAgICAgICAgICAgRmlyZXN0b3JlU2NoZW1hLkZpZWxkcy5wdWJsaWNLZXlCYXNlNjQ6IHB1YmxpY0tleQogICAgICAgICAgICBdCiAgICAgICAgICAgIGlmICFlbWFpbC5pc0VtcHR5IHsgcHJvZmlsZURhdGFbRmlyZXN0b3JlU2NoZW1hLkZpZWxkcy5lbWFpbEhhc2hdID0gQ3J5cHRvU2VydmljZS5lbWFpbFNIQTI1NihlbWFpbCkgfQogICAgICAgICAgICBpZiAhZXhpc3RpbmcuZXhpc3RzIHsKICAgICAgICAgICAgICAgIHByb2ZpbGVEYXRhW0ZpcmVzdG9yZVNjaGVtYS5GaWVsZHMudWlkXSA9IHVpZAogICAgICAgICAgICAgICAgcHJvZmlsZURhdGFbRmlyZXN0b3JlU2NoZW1hLkZpZWxkcy5kaXNwbGF5TmFtZV0gPSBuYW1lCiAgICAgICAgICAgICAgICBwcm9maWxlRGF0YVtGaXJlc3RvcmVTY2hlbWEuRmllbGRzLmNyZWF0ZWRBdF0gPSBGaWVsZFZhbHVlLnNlcnZlclRpbWVzdGFtcCgpCiAgICAgICAgICAgICAgICBpZiBsZXQgcGhvdG8gPSB1c2VyLnBob3RvVVJMPy5hYnNvbHV0ZVN0cmluZywgcGhvdG8uY291bnQgPD0gRmlyZXN0b3JlU2NoZW1hLkxpbWl0cy5tYXhQaG90b1VybExlbmd0aCB7CiAgICAgICAgICAgICAgICAgICAgcHJvZmlsZURhdGFbRmlyZXN0b3JlU2NoZW1hLkZpZWxkcy5waG90b1VybF0gPSBwaG90bwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIC8vIEEgc2luZ2xlIGJhdGNoIGF2b2lkcyBzZXJpYWwgbmV0d29yayByb3VuZCB0cmlwcyB3aGlsZSBwcmVzZXJ2aW5nIGV4aXN0aW5nIGZpZWxkcy4KICAgICAgICAgICAgbGV0IGJhdGNoID0gZGIuYmF0Y2goKQogICAgICAgICAgICBiYXRjaC5zZXREYXRhKHByb2ZpbGVEYXRhLCBmb3JEb2N1bWVudDogdXNlclJlZiwgbWVyZ2U6IHRydWUpCiAgICAgICAgICAgIGlmICFlbWFpbC5pc0VtcHR5IHsKICAgICAgICAgICAgICAgIHZhciBwcml2YXRlRGF0YTogW1N0cmluZzogQW55XSA9IFsKICAgICAgICAgICAgICAgICAgICBGaXJlc3RvcmVTY2hlbWEuRmllbGRzLnVpZDogdWlkLAogICAgICAgICAgICAgICAgICAgIEZpcmVzdG9yZVNjaGVtYS5GaWVsZHMuZW1haWw6IGVtYWlsLAogICAgICAgICAgICAgICAgICAgIEZpcmVzdG9yZVNjaGVtYS5GaWVsZHMudXBkYXRlZEF0OiBGaWVsZFZhbHVlLnNlcnZlclRpbWVzdGFtcCgpCiAgICAgICAgICAgICAgICBdCiAgICAgICAgICAgICAgICBpZiAhcHJpdmF0ZVNuYXAuZXhpc3RzIHsgcHJpdmF0ZURhdGFbRmlyZXN0b3JlU2NoZW1hLkZpZWxkcy5jcmVhdGVkQXRdID0gRmllbGRWYWx1ZS5zZXJ2ZXJUaW1lc3RhbXAoKSB9CiAgICAgICAgICAgICAgICBiYXRjaC5zZXREYXRhKHByaXZhdGVEYXRhLCBmb3JEb2N1bWVudDogcHJpdmF0ZVJlZiwgbWVyZ2U6IHRydWUpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgdHJ5IGF3YWl0IGJhdGNoLmNvbW1pdCgpCiAgICAgICAgICAgIHZhciBwcm9maWxlID0gKHRyeT8gZXhpc3RpbmcuZGF0YShhczogVXNlclByb2ZpbGUuc2VsZikpID8/IFVzZXJQcm9maWxlKGlkOiB1aWQsIHVpZDogdWlkLCBkaXNwbGF5TmFtZTogbmFtZSkKICAgICAgICAgICAgaWYgcHJvZmlsZS51aWQuaXNFbXB0eSB7IHByb2ZpbGUudWlkID0gdWlkIH0KICAgICAgICAgICAgcHJvZmlsZS5wdWJsaWNLZXlCYXNlNjQgPSBwdWJsaWNLZXkKICAgICAgICAgICAgcHJvZmlsZS52ZXJpZmllZCA9IHRydWUKICAgICAgICAgICAgcHJvZmlsZS5pc09ubGluZSA9IHRydWUKICAgICAgICAgICAgcmV0dXJuIHByb2ZpbGUKICAgICAgICB9IGNhdGNoIHsKICAgICAgICAgICAgdHJ5PyBzaWduT3V0KCkKICAgICAgICAgICAgdGhyb3cgZXJyb3IKICAgICAgICB9CiAgICB9CgogICAgZnVuYyB1cGRhdGVQcm9maWxlKHVpZDogU3RyaW5nLCBkaXNwbGF5TmFtZTogU3RyaW5nLCBiaW86IFN0cmluZykgYXN5bmMgdGhyb3dzIHsKICAgICAgICBndWFyZCAhdWlkLmlzRW1wdHksIGF1dGguY3VycmVudFVzZXI/LnVpZCA9PSB1aWQgZWxzZSB7CiAgICAgICAgICAgIHRocm93IE5TRXJyb3IoZG9tYWluOiAiQ2lwaGVyQ2hhdEF1dGgiLCBjb2RlOiA0MDEsIHVzZXJJbmZvOiBbTlNMb2NhbGl6ZWREZXNjcmlwdGlvbktleTogIlBsZWFzZSBzaWduIGluIGFnYWluIHRvIGVkaXQgeW91ciBwcm9maWxlLiJdKQogICAgICAgIH0KICAgICAgICBsZXQgc2FmZU5hbWUgPSBTdHJpbmcoZGlzcGxheU5hbWUudHJpbW1pbmdDaGFyYWN0ZXJzKGluOiAud2hpdGVzcGFjZXNBbmROZXdsaW5lcykucHJlZml4KEZpcmVzdG9yZVNjaGVtYS5MaW1pdHMubWF4RGlzcGxheU5hbWUpKQogICAgICAgIGd1YXJkICFzYWZlTmFtZS5pc0VtcHR5IGVsc2UgewogICAgICAgICAgICB0aHJvdyBOU0Vycm9yKGRvbWFpbjogIkNpcGhlckNoYXRBdXRoIiwgY29kZTogNDAwLCB1c2VySW5mbzogW05TTG9jYWxpemVkRGVzY3JpcHRpb25LZXk6ICJEaXNwbGF5IG5hbWUgY2Fubm90IGJlIGVtcHR5LiJdKQogICAgICAgIH0KICAgICAgICBsZXQgc2FmZUJpbyA9IFN0cmluZyhiaW8udHJpbW1pbmdDaGFyYWN0ZXJzKGluOiAud2hpdGVzcGFjZXNBbmROZXdsaW5lcykucHJlZml4KEZpcmVzdG9yZVNjaGVtYS5MaW1pdHMubWF4QmlvKSkKICAgICAgICB0cnkgYXdhaXQgZGIuY29sbGVjdGlvbihGaXJlc3RvcmVTY2hlbWEuQ29sbGVjdGlvbnMudXNlcnMpLmRvY3VtZW50KHVpZCkudXBkYXRlRGF0YShbCiAgICAgICAgICAgIEZpcmVzdG9yZVNjaGVtYS5GaWVsZHMuZGlzcGxheU5hbWU6IHNhZmVOYW1lLAogICAgICAgICAgICBGaXJlc3RvcmVTY2hlbWEuRmllbGRzLmJpbzogc2FmZUJpbywKICAgICAgICAgICAgRmlyZXN0b3JlU2NoZW1hLkZpZWxkcy52ZXJpZmllZDogdHJ1ZSwKICAgICAgICAgICAgRmlyZXN0b3JlU2NoZW1hLkZpZWxkcy51cGRhdGVkQXQ6IEZpZWxkVmFsdWUuc2VydmVyVGltZXN0YW1wKCkKICAgICAgICBdKQogICAgfQoKICAgIC8vLyBNYXJrcyB0aGUgdXNlciBvZmZsaW5lIEJFRk9SRSBzaWduLW91dCBpbnZhbGlkYXRlcyB0aGUgRmlyZWJhc2UgQXV0aCBzZXNzaW9uLgogICAgZnVuYyBzZXRPbmxpbmUoXyBpc09ubGluZTogQm9vbCwgdWlkOiBTdHJpbmcpIGFzeW5jIHsKICAgICAgICBndWFyZCAhdWlkLmlzRW1wdHksIGF1dGguY3VycmVudFVzZXI/LnVpZCA9PSB1aWQgZWxzZSB7IHJldHVybiB9CiAgICAgICAgZG8gewogICAgICAgICAgICB0cnkgYXdhaXQgZGIuY29sbGVjdGlvbihGaXJlc3RvcmVTY2hlbWEuQ29sbGVjdGlvbnMudXNlcnMpLmRvY3VtZW50KHVpZCkudXBkYXRlRGF0YShbCiAgICAgICAgICAgICAgICBGaXJlc3RvcmVTY2hlbWEuRmllbGRzLmlzT25saW5lOiBpc09ubGluZSwKICAgICAgICAgICAgICAgIEZpcmVzdG9yZVNjaGVtYS5GaWVsZHMubGFzdFNlZW5BdDogRmllbGRWYWx1ZS5zZXJ2ZXJUaW1lc3RhbXAoKSwKICAgICAgICAgICAgICAgIEZpcmVzdG9yZVNjaGVtYS5GaWVsZHMudXBkYXRlZEF0OiBGaWVsZFZhbHVlLnNlcnZlclRpbWVzdGFtcCgpCiAgICAgICAgICAgIF0pCiAgICAgICAgfSBjYXRjaCB7CiAgICAgICAgICAgIC8vIFByZXNlbmNlIHVwZGF0ZSBpcyBiZXN0LWVmZm9ydCB3aGVuIG9mZmxpbmUuCiAgICAgICAgfQogICAgfQoKICAgIGZ1bmMgc2lnbk91dCgpIHRocm93cyB7CiAgICAgICAgQ3J5cHRvU2VydmljZS5zaGFyZWQuY2xlYXJDYWNoZWRLZXlzKCkKICAgICAgICBHSURTaWduSW4uc2hhcmVkSW5zdGFuY2Uuc2lnbk91dCgpCiAgICAgICAgdHJ5IGF1dGguc2lnbk91dCgpCiAgICB9Cn0K
+import Foundation
+import FirebaseAuth
+import FirebaseCore
+import FirebaseFirestore
+import GoogleSignIn
+
+enum FirestoreProvider {
+    static var db: Firestore {
+        precondition(AppConfig.isValidNamedDatabaseId(), "Invalid Firestore named database ID in AppConfig.")
+        return Firestore.firestore(database: AppConfig.firestoreDatabaseId)
+    }
+}
+
+@MainActor
+final class AuthService {
+    private lazy var auth: Auth = Auth.auth()
+    private lazy var db: Firestore = FirestoreProvider.db
+
+    var currentUser: User? { auth.currentUser }
+
+    func signInWithGoogle() async throws -> User {
+        guard let clientID = FirebaseApp.app()?.options.clientID,
+              !clientID.isEmpty,
+              !clientID.contains("REPLACE_WITH") else {
+            throw NSError(
+                domain: "CipherChatAuth",
+                code: -1,
+                userInfo: [NSLocalizedDescriptionKey: "Google Sign-In is not configured. Add your real GoogleService-Info.plist."]
+            )
+        }
+        let expectedScheme = clientID.split(separator: ".").reversed().joined(separator: ".").lowercased()
+        let urlTypes = Bundle.main.object(forInfoDictionaryKey: "CFBundleURLTypes") as? [[String: Any]] ?? []
+        let schemes = urlTypes.flatMap { $0["CFBundleURLSchemes"] as? [String] ?? [] }.map { $0.lowercased() }
+        guard schemes.contains(expectedScheme) else {
+            throw NSError(domain: "CipherChatAuth", code: -4, userInfo: [
+                NSLocalizedDescriptionKey: "Google Sign-In is missing its callback URL scheme. Check the app's Info.plist configuration."
+            ])
+        }
+        let serverClientID = (Bundle.main.url(forResource: "GoogleService-Info", withExtension: "plist")
+            .flatMap { NSDictionary(contentsOf: $0) }?["GIDServerClientID"] as? String)
+        let result = try await PlatformAuthPresenter.signInWithGoogle(clientID: clientID, serverClientID: serverClientID)
+        guard let idToken = result.user.idToken?.tokenString else {
+            throw NSError(
+                domain: "CipherChatAuth",
+                code: -3,
+                userInfo: [NSLocalizedDescriptionKey: "Google Sign-In did not return a valid token."]
+            )
+        }
+
+        let credential = GoogleAuthProvider.credential(
+            withIDToken: idToken,
+            accessToken: result.user.accessToken.tokenString
+        )
+        let authResult = try await auth.signIn(with: credential)
+        return authResult.user
+    }
+
+    /// Checks server-side ban status FIRST, initializes Keychain key safely,
+    /// and signs out cleanly if any step fails so Auth never stays stale.
+    func ensureUserProfileAndKeys(for user: User) async throws -> UserProfile {
+        let uid = user.uid
+        let userRef = db.collection(FirestoreSchema.Collections.users).document(uid)
+        let privateRef = userRef.collection(FirestoreSchema.Collections.privateInfo).document(FirestoreSchema.Docs.privateInfo)
+        do {
+            async let banRead = db.collection(FirestoreSchema.Collections.bannedUsers).document(uid).getDocument()
+            async let profileRead = userRef.getDocument()
+            async let privateRead = privateRef.getDocument()
+            let banSnap = try await banRead
+            if banSnap.exists {
+                let reason = (try? banSnap.data(as: BannedUser.self))?.reason?.trimmingCharacters(in: .whitespacesAndNewlines) ?? ""
+                let suffix = reason.isEmpty ? "" : "\n\nReason: \(reason)"
+                throw NSError(domain: "CipherChatBan", code: 403, userInfo: [
+                    NSLocalizedDescriptionKey: "Your account has been suspended by an administrator.\(suffix)"
+                ])
+            }
+            let (existing, privateSnap) = try await (profileRead, privateRead)
+            let publicKey = try CryptoService.shared.getOrCreatePublicKeyBase64(uid: uid)
+            let rawName = user.displayName?.trimmingCharacters(in: .whitespacesAndNewlines) ?? ""
+            let name = String((rawName.isEmpty ? "CipherChat User" : rawName).prefix(FirestoreSchema.Limits.maxDisplayName))
+            let email = user.email?.trimmingCharacters(in: .whitespacesAndNewlines) ?? ""
+            if existing.exists,
+               var profile = try? existing.data(as: UserProfile.self),
+               profile.verified, profile.publicKeyBase64 == publicKey,
+               (email.isEmpty || (privateSnap.get(FirestoreSchema.Fields.email) as? String) == email),
+               (email.isEmpty || profile.emailHash == CryptoService.emailSHA256(email)) {
+                if profile.uid.isEmpty { profile.uid = uid }
+                Task { await self.setOnline(true, uid: uid) }
+                return profile
+            }
+            var profileData: [String: Any] = [
+                FirestoreSchema.Fields.verified: true,
+                FirestoreSchema.Fields.isOnline: true,
+                FirestoreSchema.Fields.lastSeenAt: FieldValue.serverTimestamp(),
+                FirestoreSchema.Fields.updatedAt: FieldValue.serverTimestamp(),
+                FirestoreSchema.Fields.publicKeyBase64: publicKey
+            ]
+            if !email.isEmpty { profileData[FirestoreSchema.Fields.emailHash] = CryptoService.emailSHA256(email) }
+            if !existing.exists {
+                profileData[FirestoreSchema.Fields.uid] = uid
+                profileData[FirestoreSchema.Fields.displayName] = name
+                profileData[FirestoreSchema.Fields.createdAt] = FieldValue.serverTimestamp()
+                if let photo = user.photoURL?.absoluteString, photo.count <= FirestoreSchema.Limits.maxPhotoUrlLength {
+                    profileData[FirestoreSchema.Fields.photoUrl] = photo
+                }
+            }
+            // A single batch avoids serial network round trips while preserving existing fields.
+            let batch = db.batch()
+            batch.setData(profileData, forDocument: userRef, merge: true)
+            if !email.isEmpty {
+                var privateData: [String: Any] = [
+                    FirestoreSchema.Fields.uid: uid,
+                    FirestoreSchema.Fields.email: email,
+                    FirestoreSchema.Fields.updatedAt: FieldValue.serverTimestamp()
+                ]
+                if !privateSnap.exists { privateData[FirestoreSchema.Fields.createdAt] = FieldValue.serverTimestamp() }
+                batch.setData(privateData, forDocument: privateRef, merge: true)
+            }
+            try await batch.commit()
+            var profile = (try? existing.data(as: UserProfile.self)) ?? UserProfile(id: uid, uid: uid, displayName: name)
+            if profile.uid.isEmpty { profile.uid = uid }
+            profile.publicKeyBase64 = publicKey
+            profile.verified = true
+            profile.isOnline = true
+            return profile
+        } catch {
+            try? signOut()
+            throw error
+        }
+    }
+
+    func updateProfile(uid: String, displayName: String, bio: String) async throws {
+        guard !uid.isEmpty, auth.currentUser?.uid == uid else {
+            throw NSError(domain: "CipherChatAuth", code: 401, userInfo: [NSLocalizedDescriptionKey: "Please sign in again to edit your profile."])
+        }
+        let safeName = String(displayName.trimmingCharacters(in: .whitespacesAndNewlines).prefix(FirestoreSchema.Limits.maxDisplayName))
+        guard !safeName.isEmpty else {
+            throw NSError(domain: "CipherChatAuth", code: 400, userInfo: [NSLocalizedDescriptionKey: "Display name cannot be empty."])
+        }
+        let safeBio = String(bio.trimmingCharacters(in: .whitespacesAndNewlines).prefix(FirestoreSchema.Limits.maxBio))
+        try await db.collection(FirestoreSchema.Collections.users).document(uid).updateData([
+            FirestoreSchema.Fields.displayName: safeName,
+            FirestoreSchema.Fields.bio: safeBio,
+            FirestoreSchema.Fields.verified: true,
+            FirestoreSchema.Fields.updatedAt: FieldValue.serverTimestamp()
+        ])
+    }
+
+    /// Marks the user offline BEFORE sign-out invalidates the Firebase Auth session.
+    func setOnline(_ isOnline: Bool, uid: String) async {
+        guard !uid.isEmpty, auth.currentUser?.uid == uid else { return }
+        do {
+            try await db.collection(FirestoreSchema.Collections.users).document(uid).updateData([
+                FirestoreSchema.Fields.isOnline: isOnline,
+                FirestoreSchema.Fields.lastSeenAt: FieldValue.serverTimestamp(),
+                FirestoreSchema.Fields.updatedAt: FieldValue.serverTimestamp()
+            ])
+        } catch {
+            // Presence update is best-effort when offline.
+        }
+    }
+
+    func signOut() throws {
+        CryptoService.shared.clearCachedKeys()
+        GIDSignIn.sharedInstance.signOut()
+        try auth.signOut()
+    }
+}
+

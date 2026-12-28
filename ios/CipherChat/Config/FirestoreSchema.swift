@@ -1,1 +1,165 @@
-aW1wb3J0IEZvdW5kYXRpb24KaW1wb3J0IE9TTG9nCmltcG9ydCBGaXJlYmFzZUF1dGgKaW1wb3J0IEZpcmViYXNlRmlyZXN0b3JlCgovLy8gQ2VudHJhbGl6ZWQgRmlyZXN0b3JlIGNvbGxlY3Rpb24gbmFtZXMsIGZpZWxkIG5hbWVzLCBhbmQgdmFsaWRhdGlvbiBsaW1pdHMuCi8vLyBNdXN0IHN0YXkgc3RyaWN0bHkgYWxpZ25lZCB3aXRoIGBmaXJlc3RvcmUucnVsZXNgLgplbnVtIEZpcmVzdG9yZVNjaGVtYSB7CiAgICBlbnVtIENvbGxlY3Rpb25zIHsKICAgICAgICBzdGF0aWMgbGV0IHVzZXJzID0gInVzZXJzIgogICAgICAgIHN0YXRpYyBsZXQgcHJpdmF0ZUluZm8gPSAicHJpdmF0ZSIKICAgICAgICBzdGF0aWMgbGV0IGNoYXRzID0gImNoYXRzIgogICAgICAgIHN0YXRpYyBsZXQgbWVzc2FnZXMgPSAibWVzc2FnZXMiCiAgICAgICAgc3RhdGljIGxldCBjb21tdW5pdGllcyA9ICJjb21tdW5pdGllcyIKICAgICAgICBzdGF0aWMgbGV0IGdyb3VwcyA9ICJncm91cHMiCiAgICAgICAgc3RhdGljIGxldCBjYWxscyA9ICJjYWxscyIKICAgICAgICBzdGF0aWMgbGV0IGJhbm5lZFVzZXJzID0gImJhbm5lZFVzZXJzIgogICAgICAgIHN0YXRpYyBsZXQgYWRtaW5BdWRpdExvZ3MgPSAiYWRtaW5BdWRpdExvZ3MiCiAgICB9CgogICAgZW51bSBEb2NzIHsKICAgICAgICBzdGF0aWMgbGV0IHByaXZhdGVJbmZvID0gImluZm8iCiAgICB9CgogICAgZW51bSBGaWVsZHMgewogICAgICAgIHN0YXRpYyBsZXQgdWlkID0gInVpZCIKICAgICAgICBzdGF0aWMgbGV0IGRpc3BsYXlOYW1lID0gImRpc3BsYXlOYW1lIgogICAgICAgIHN0YXRpYyBsZXQgcGhvdG9VcmwgPSAicGhvdG9VcmwiCiAgICAgICAgc3RhdGljIGxldCBiaW8gPSAiYmlvIgogICAgICAgIHN0YXRpYyBsZXQgZW1haWwgPSAiZW1haWwiCiAgICAgICAgc3RhdGljIGxldCBlbWFpbEhhc2ggPSAiZW1haWxIYXNoIgogICAgICAgIHN0YXRpYyBsZXQgcHVibGljS2V5QmFzZTY0ID0gInB1YmxpY0tleUJhc2U2NCIKICAgICAgICBzdGF0aWMgbGV0IHZlcmlmaWVkID0gInZlcmlmaWVkIgogICAgICAgIHN0YXRpYyBsZXQgaXNPbmxpbmUgPSAiaXNPbmxpbmUiCiAgICAgICAgc3RhdGljIGxldCBsYXN0U2VlbkF0ID0gImxhc3RTZWVuQXQiCiAgICAgICAgc3RhdGljIGxldCBjcmVhdGVkQXQgPSAiY3JlYXRlZEF0IgogICAgICAgIHN0YXRpYyBsZXQgdXBkYXRlZEF0ID0gInVwZGF0ZWRBdCIKCiAgICAgICAgc3RhdGljIGxldCBwYXJ0aWNpcGFudFVpZHMgPSAicGFydGljaXBhbnRVaWRzIgogICAgICAgIHN0YXRpYyBsZXQgY2hhdElkID0gImNoYXRJZCIKICAgICAgICBzdGF0aWMgbGV0IHNlbmRlcklkID0gInNlbmRlcklkIgogICAgICAgIHN0YXRpYyBsZXQgc2VuZGVyTmFtZSA9ICJzZW5kZXJOYW1lIgogICAgICAgIHN0YXRpYyBsZXQgcmVjZWl2ZXJJZCA9ICJyZWNlaXZlcklkIgogICAgICAgIHN0YXRpYyBsZXQgY2lwaGVydGV4dEZvclNlbmRlciA9ICJjaXBoZXJ0ZXh0Rm9yU2VuZGVyIgogICAgICAgIHN0YXRpYyBsZXQgY2lwaGVydGV4dEZvclJlY2VpdmVyID0gImNpcGhlcnRleHRGb3JSZWNlaXZlciIKICAgICAgICBzdGF0aWMgbGV0IG1lc3NhZ2VUeXBlID0gIm1lc3NhZ2VUeXBlIgogICAgICAgIHN0YXRpYyBsZXQgbGFzdFNlbmRlcklkID0gImxhc3RTZW5kZXJJZCIKICAgICAgICBzdGF0aWMgbGV0IGxhc3RTZW5kZXJOYW1lID0gImxhc3RTZW5kZXJOYW1lIgogICAgICAgIHN0YXRpYyBsZXQgbGFzdFJlY2VpdmVySWQgPSAibGFzdFJlY2VpdmVySWQiCiAgICAgICAgc3RhdGljIGxldCBsYXN0Q2lwaGVydGV4dEZvclNlbmRlciA9ICJsYXN0Q2lwaGVydGV4dEZvclNlbmRlciIKICAgICAgICBzdGF0aWMgbGV0IGxhc3RDaXBoZXJ0ZXh0Rm9yUmVjZWl2ZXIgPSAibGFzdENpcGhlcnRleHRGb3JSZWNlaXZlciIKICAgICAgICBzdGF0aWMgbGV0IGxhc3RDaXBoZXJ0ZXh0c0J5VWlkID0gImxhc3RDaXBoZXJ0ZXh0c0J5VWlkIgogICAgICAgIHN0YXRpYyBsZXQgbGFzdE1lc3NhZ2VUeXBlID0gImxhc3RNZXNzYWdlVHlwZSIKICAgICAgICBzdGF0aWMgbGV0IGxhc3RNZXNzYWdlQXQgPSAibGFzdE1lc3NhZ2VBdCIKICAgICAgICBzdGF0aWMgbGV0IHBpbm5lZE1lc3NhZ2VJZCA9ICJwaW5uZWRNZXNzYWdlSWQiCiAgICAgICAgc3RhdGljIGxldCBwaW5uZWRCeVVpZCA9ICJwaW5uZWRCeVVpZCIKICAgICAgICBzdGF0aWMgbGV0IHBpbm5lZEF0ID0gInBpbm5lZEF0IgogICAgICAgIHN0YXRpYyBsZXQgZGVsZXRlZEZvclVpZHMgPSAiZGVsZXRlZEZvclVpZHMiCiAgICAgICAgc3RhdGljIGxldCBkZWxldGVkRm9yRXZlcnlvbmUgPSAiZGVsZXRlZEZvckV2ZXJ5b25lIgoKICAgICAgICBzdGF0aWMgbGV0IG5hbWUgPSAibmFtZSIKICAgICAgICBzdGF0aWMgbGV0IGRlc2NyaXB0aW9uID0gImRlc2NyaXB0aW9uIgogICAgICAgIHN0YXRpYyBsZXQgY3JlYXRvcklkID0gImNyZWF0b3JJZCIKICAgICAgICBzdGF0aWMgbGV0IG1lbWJlclVpZHMgPSAibWVtYmVyVWlkcyIKICAgICAgICBzdGF0aWMgbGV0IGFkbWluVWlkcyA9ICJhZG1pblVpZHMiCiAgICAgICAgc3RhdGljIGxldCB1cGRhdGVzR3JvdXBJZCA9ICJ1cGRhdGVzR3JvdXBJZCIKICAgICAgICBzdGF0aWMgbGV0IGNvbW11bml0eUlkID0gImNvbW11bml0eUlkIgogICAgICAgIHN0YXRpYyBsZXQgdXBkYXRlc0NoYW5uZWwgPSAidXBkYXRlc0NoYW5uZWwiCiAgICAgICAgc3RhdGljIGxldCBncm91cElkID0gImdyb3VwSWQiCiAgICAgICAgc3RhdGljIGxldCBjaXBoZXJ0ZXh0c0J5VWlkID0gImNpcGhlcnRleHRzQnlVaWQiCgogICAgICAgIHN0YXRpYyBsZXQgY2FsbGVySWQgPSAiY2FsbGVySWQiCiAgICAgICAgc3RhdGljIGxldCBjYWxsZWVJZCA9ICJjYWxsZWVJZCIKICAgICAgICBzdGF0aWMgbGV0IGNhbGxlck5hbWUgPSAiY2FsbGVyTmFtZSIKICAgICAgICBzdGF0aWMgbGV0IGNhbGxlZU5hbWUgPSAiY2FsbGVlTmFtZSIKICAgICAgICBzdGF0aWMgbGV0IGNhbGxUeXBlID0gImNhbGxUeXBlIgogICAgICAgIHN0YXRpYyBsZXQgc3RhdHVzID0gInN0YXR1cyIKCiAgICAgICAgc3RhdGljIGxldCByZWFzb24gPSAicmVhc29uIgogICAgICAgIHN0YXRpYyBsZXQgYmFubmVkQnlFbWFpbCA9ICJiYW5uZWRCeUVtYWlsIgogICAgICAgIHN0YXRpYyBsZXQgYmFubmVkQXQgPSAiYmFubmVkQXQiCgogICAgICAgIHN0YXRpYyBsZXQgYWN0aW9uID0gImFjdGlvbiIKICAgICAgICBzdGF0aWMgbGV0IHRhcmdldFVpZCA9ICJ0YXJnZXRVaWQiCiAgICAgICAgc3RhdGljIGxldCBhZG1pblVpZCA9ICJhZG1pblVpZCIKICAgICAgICBzdGF0aWMgbGV0IGFkbWluRW1haWwgPSAiYWRtaW5FbWFpbCIKICAgICAgICBzdGF0aWMgbGV0IHRpbWVzdGFtcCA9ICJ0aW1lc3RhbXAiCiAgICB9CgogICAgZW51bSBMaW1pdHMgewogICAgICAgIHN0YXRpYyBsZXQgbWF4RGlzcGxheU5hbWUgPSA4MAogICAgICAgIHN0YXRpYyBsZXQgbWF4QmlvID0gMTYwCiAgICAgICAgc3RhdGljIGxldCBtYXhHcm91cE5hbWUgPSA4MAogICAgICAgIHN0YXRpYyBsZXQgbWF4R3JvdXBEZXNjcmlwdGlvbiA9IDI0MAogICAgICAgIHN0YXRpYyBsZXQgbWF4R3JvdXBNZW1iZXJzID0gMTAwCiAgICAgICAgc3RhdGljIGxldCBtYXhSZWFzb25MZW5ndGggPSAyNDAKICAgICAgICBzdGF0aWMgbGV0IG1heFBsYWludGV4dEJ5dGVzID0gNjVfNTM2CiAgICAgICAgc3RhdGljIGxldCBtYXhQdWJsaWNLZXlMZW5ndGggPSA0MDk2CiAgICAgICAgc3RhdGljIGxldCBtYXhQaG90b1VybExlbmd0aCA9IDY1XzUzNgogICAgICAgIHN0YXRpYyBsZXQgc3RhbGVSaW5naW5nVGltZW91dFNlY29uZHM6IFRpbWVJbnRlcnZhbCA9IDYwCiAgICB9CgogICAgc3RhdGljIGZ1bmMgdXNlclJlYWRhYmxlRXJyb3IoXyBlcnJvcjogRXJyb3IpIC0+IFN0cmluZyB7CiAgICAgICAgbGV0IG5zRXJyb3IgPSBlcnJvciBhcyBOU0Vycm9yCiAgICAgICAgTG9nZ2VyKHN1YnN5c3RlbTogImNvbS5haXN0dWRpby5jaXBoZXJjaGF0IiwgY2F0ZWdvcnk6ICJBdXRoIikKICAgICAgICAgICAgLmVycm9yKCJ1c2VyUmVhZGFibGVFcnJvciBkb21haW49XChuc0Vycm9yLmRvbWFpbiwgcHJpdmFjeTogLnB1YmxpYykgY29kZT1cKG5zRXJyb3IuY29kZSkgZGVzYz1cKG5zRXJyb3IubG9jYWxpemVkRGVzY3JpcHRpb24sIHByaXZhY3k6IC5wdWJsaWMpIikKICAgICAgICBpZiBuc0Vycm9yLmRvbWFpbiA9PSBGaXJlc3RvcmVFcnJvckRvbWFpbiwKICAgICAgICAgICBsZXQgY29kZSA9IEZpcmVzdG9yZUVycm9yQ29kZS5Db2RlKHJhd1ZhbHVlOiBuc0Vycm9yLmNvZGUpIHsKICAgICAgICAgICAgc3dpdGNoIGNvZGUgewogICAgICAgICAgICBjYXNlIC5wZXJtaXNzaW9uRGVuaWVkOgogICAgICAgICAgICAgICAgcmV0dXJuICJZb3UgZG8gbm90IGhhdmUgcGVybWlzc2lvbiB0byBwZXJmb3JtIHRoaXMgYWN0aW9uLiIKICAgICAgICAgICAgY2FzZSAudW5hdmFpbGFibGUsIC5kZWFkbGluZUV4Y2VlZGVkOgogICAgICAgICAgICAgICAgcmV0dXJuICJOZXR3b3JrIHVuYXZhaWxhYmxlLiBQbGVhc2UgY2hlY2sgeW91ciBjb25uZWN0aW9uIGFuZCB0cnkgYWdhaW4uIgogICAgICAgICAgICBjYXNlIC51bmF1dGhlbnRpY2F0ZWQ6CiAgICAgICAgICAgICAgICByZXR1cm4gIllvdXIgc2Vzc2lvbiBleHBpcmVkLiBQbGVhc2Ugc2lnbiBpbiBhZ2Fpbi4iCiAgICAgICAgICAgIGNhc2UgLm5vdEZvdW5kOgogICAgICAgICAgICAgICAgcmV0dXJuICJUaGUgcmVxdWVzdGVkIGl0ZW0gbm8gbG9uZ2VyIGV4aXN0cy4iCiAgICAgICAgICAgIGNhc2UgLmZhaWxlZFByZWNvbmRpdGlvbiwgLmludmFsaWRBcmd1bWVudDoKICAgICAgICAgICAgICAgIHJldHVybiAiVGhpcyByZXF1ZXN0IGNvdWxkIG5vdCBiZSBjb21wbGV0ZWQgZHVlIHRvIGludmFsaWQgb3Igb3V0ZGF0ZWQgZGF0YS4iCiAgICAgICAgICAgIGRlZmF1bHQ6CiAgICAgICAgICAgICAgICByZXR1cm4gIkEgc2VydmVyIGVycm9yIG9jY3VycmVkLiBQbGVhc2UgdHJ5IGFnYWluLiIKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBpZiBuc0Vycm9yLmRvbWFpbiA9PSBBdXRoRXJyb3JEb21haW4gewogICAgICAgICAgICBzd2l0Y2ggbnNFcnJvci5jb2RlIHsKICAgICAgICAgICAgY2FzZSBBdXRoRXJyb3JDb2RlLm5ldHdvcmtFcnJvci5yYXdWYWx1ZToKICAgICAgICAgICAgICAgIHJldHVybiAiW0FVVEgtRklSRUJBU0UtTkVUV09SS10gTmV0d29yayBlcnJvciB3aGlsZSBzaWduaW5nIGluLiBDaGVjayB5b3VyIGNvbm5lY3Rpb24gYW5kIHRyeSBhZ2Fpbi4iCiAgICAgICAgICAgIGNhc2UgQXV0aEVycm9yQ29kZS51c2VyRGlzYWJsZWQucmF3VmFsdWU6CiAgICAgICAgICAgICAgICByZXR1cm4gIltBVVRILUZJUkVCQVNFLURJU0FCTEVEXSBUaGlzIEdvb2dsZSBhY2NvdW50IGhhcyBiZWVuIGRpc2FibGVkIGluIEZpcmViYXNlLiIKICAgICAgICAgICAgY2FzZSBBdXRoRXJyb3JDb2RlLmludmFsaWRDcmVkZW50aWFsLnJhd1ZhbHVlLCBBdXRoRXJyb3JDb2RlLnVzZXJUb2tlbkV4cGlyZWQucmF3VmFsdWU6CiAgICAgICAgICAgICAgICByZXR1cm4gIltBVVRILUZJUkVCQVNFLUNSRURFTlRJQUxdIEdvb2dsZSByZXR1cm5lZCBhbiBleHBpcmVkIG9yIGludmFsaWQgY3JlZGVudGlhbC4gU2lnbiBpbiBhZ2Fpbi4iCiAgICAgICAgICAgIGNhc2UgMTc5OTU6CiAgICAgICAgICAgICAgICByZXR1cm4gIltBVVRILUZJUkVCQVNFLUlOVEVSTkFMXSBGaXJlYmFzZSBjb3VsZCBub3QgdmFsaWRhdGUgdGhpcyBHb29nbGUgY3JlZGVudGlhbC4gVmVyaWZ5IHRoZSBGaXJlYmFzZSBHb29nbGUgcHJvdmlkZXIsIE9BdXRoIGNsaWVudCBJRCwgYW5kIGFwcCBidW5kbGUgSUQgaW4gdGhlIEZpcmViYXNlIENvbnNvbGUuIgogICAgICAgICAgICBkZWZhdWx0OgogICAgICAgICAgICAgICAgcmV0dXJuICJbQVVUSC1GSVJFQkFTRS1cKG5zRXJyb3IuY29kZSldIEZpcmViYXNlIHJlamVjdGVkIHRoZSBHb29nbGUgY3JlZGVudGlhbC4iCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgaWYgbnNFcnJvci5kb21haW4gPT0gIkNpcGhlckNoYXRBdXRoIiB7CiAgICAgICAgICAgIHN3aXRjaCBuc0Vycm9yLmNvZGUgewogICAgICAgICAgICBjYXNlIC0xOiByZXR1cm4gIltBVVRILUNPTkZJR10gR29vZ2xlIFNpZ24tSW4gaXMgbm90IGNvbmZpZ3VyZWQgZm9yIHRoaXMgdGFyZ2V0LiIKICAgICAgICAgICAgY2FzZSAtMjogcmV0dXJuICJbQVVUSC1QUkVTRU5URVJdIE5vIGFjdGl2ZSBhcHAgd2luZG93IGlzIGF2YWlsYWJsZSBmb3IgR29vZ2xlIFNpZ24tSW4uIgogICAgICAgICAgICBjYXNlIC0zOiByZXR1cm4gIltBVVRILVRPS0VOXSBHb29nbGUgY29tcGxldGVkLCBidXQgcmV0dXJuZWQgbm8gSUQgdG9rZW4uIgogICAgICAgICAgICBjYXNlIC00OiByZXR1cm4gIltBVVRILUNBTExCQUNLXSBUaGUgR29vZ2xlIGNhbGxiYWNrIFVSTCBzY2hlbWUgaXMgbWlzc2luZyBvciBtaXNtYXRjaGVkLiIKICAgICAgICAgICAgZGVmYXVsdDogcmV0dXJuICJbQVVUSC1BUFAtXChuc0Vycm9yLmNvZGUpXSAobnNFcnJvci5sb2NhbGl6ZWREZXNjcmlwdGlvbikiCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgaWYgbnNFcnJvci5kb21haW4gPT0gImNvbS5nb29nbGUuR0lEU2lnbkluIiB7CiAgICAgICAgICAgIGlmIG5zRXJyb3IuY29kZSA9PSAtNSB8fCBuc0Vycm9yLmxvY2FsaXplZERlc2NyaXB0aW9uLmxvY2FsaXplZENhc2VJbnNlbnNpdGl2ZUNvbnRhaW5zKCJjYW5jZWwiKSB7CiAgICAgICAgICAgICAgICByZXR1cm4gIltBVVRILUNBTkNFTExFRF0gR29vZ2xlIHNpZ24taW4gd2FzIGNhbmNlbGxlZCBiZWZvcmUgcmV0dXJuaW5nIHRvIHRoZSBhcHAuIgogICAgICAgICAgICB9CiAgICAgICAgICAgIHJldHVybiAiW0FVVEgtR09PR0xFLVwobnNFcnJvci5jb2RlKV0gKG5zRXJyb3IubG9jYWxpemVkRGVzY3JpcHRpb24pIgogICAgICAgIH0KICAgICAgICBpZiBsZXQgbG9jYWxpemVkID0gZXJyb3IgYXM/IExvY2FsaXplZEVycm9yLCBsZXQgZGVzYyA9IGxvY2FsaXplZC5lcnJvckRlc2NyaXB0aW9uLCAhZGVzYy5pc0VtcHR5IHsKICAgICAgICAgICAgcmV0dXJuIGRlc2MKICAgICAgICB9CiAgICAgICAgcmV0dXJuICJTb21ldGhpbmcgd2VudCB3cm9uZy4gUGxlYXNlIHRyeSBhZ2Fpbi4iCiAgICB9CgogICAgc3RhdGljIGZ1bmMgaXNWYWxpZERvY3VtZW50SWQoXyBpZDogU3RyaW5nKSAtPiBCb29sIHsKICAgICAgICBndWFyZCAhaWQuaXNFbXB0eSwgaWQuY291bnQgPD0gMTI4IGVsc2UgeyByZXR1cm4gZmFsc2UgfQogICAgICAgIGxldCBhbGxvd2VkID0gQ2hhcmFjdGVyU2V0KGNoYXJhY3RlcnNJbjogImFiY2RlZmdoaWprbG1ub3BxcnN0dXZ3eHl6QUJDREVGR0hJSktMTU5PUFFSU1RVVldYWVowMTIzNDU2Nzg5Xy0iKQogICAgICAgIHJldHVybiBpZC51bmljb2RlU2NhbGFycy5hbGxTYXRpc2Z5IHsgYWxsb3dlZC5jb250YWlucygkMCkgfQogICAgfQp9Cg==
+import Foundation
+import OSLog
+import FirebaseAuth
+import FirebaseFirestore
+
+/// Centralized Firestore collection names, field names, and validation limits.
+/// Must stay strictly aligned with `firestore.rules`.
+enum FirestoreSchema {
+    enum Collections {
+        static let users = "users"
+        static let privateInfo = "private"
+        static let chats = "chats"
+        static let messages = "messages"
+        static let communities = "communities"
+        static let groups = "groups"
+        static let calls = "calls"
+        static let bannedUsers = "bannedUsers"
+        static let adminAuditLogs = "adminAuditLogs"
+    }
+
+    enum Docs {
+        static let privateInfo = "info"
+    }
+
+    enum Fields {
+        static let uid = "uid"
+        static let displayName = "displayName"
+        static let photoUrl = "photoUrl"
+        static let bio = "bio"
+        static let email = "email"
+        static let emailHash = "emailHash"
+        static let publicKeyBase64 = "publicKeyBase64"
+        static let verified = "verified"
+        static let isOnline = "isOnline"
+        static let lastSeenAt = "lastSeenAt"
+        static let createdAt = "createdAt"
+        static let updatedAt = "updatedAt"
+
+        static let participantUids = "participantUids"
+        static let chatId = "chatId"
+        static let senderId = "senderId"
+        static let senderName = "senderName"
+        static let receiverId = "receiverId"
+        static let ciphertextForSender = "ciphertextForSender"
+        static let ciphertextForReceiver = "ciphertextForReceiver"
+        static let messageType = "messageType"
+        static let lastSenderId = "lastSenderId"
+        static let lastSenderName = "lastSenderName"
+        static let lastReceiverId = "lastReceiverId"
+        static let lastCiphertextForSender = "lastCiphertextForSender"
+        static let lastCiphertextForReceiver = "lastCiphertextForReceiver"
+        static let lastCiphertextsByUid = "lastCiphertextsByUid"
+        static let lastMessageType = "lastMessageType"
+        static let lastMessageAt = "lastMessageAt"
+        static let pinnedMessageId = "pinnedMessageId"
+        static let pinnedByUid = "pinnedByUid"
+        static let pinnedAt = "pinnedAt"
+        static let deletedForUids = "deletedForUids"
+        static let deletedForEveryone = "deletedForEveryone"
+
+        static let name = "name"
+        static let description = "description"
+        static let creatorId = "creatorId"
+        static let memberUids = "memberUids"
+        static let adminUids = "adminUids"
+        static let updatesGroupId = "updatesGroupId"
+        static let communityId = "communityId"
+        static let updatesChannel = "updatesChannel"
+        static let groupId = "groupId"
+        static let ciphertextsByUid = "ciphertextsByUid"
+
+        static let callerId = "callerId"
+        static let calleeId = "calleeId"
+        static let callerName = "callerName"
+        static let calleeName = "calleeName"
+        static let callType = "callType"
+        static let status = "status"
+
+        static let reason = "reason"
+        static let bannedByEmail = "bannedByEmail"
+        static let bannedAt = "bannedAt"
+
+        static let action = "action"
+        static let targetUid = "targetUid"
+        static let adminUid = "adminUid"
+        static let adminEmail = "adminEmail"
+        static let timestamp = "timestamp"
+    }
+
+    enum Limits {
+        static let maxDisplayName = 80
+        static let maxBio = 160
+        static let maxGroupName = 80
+        static let maxGroupDescription = 240
+        static let maxGroupMembers = 100
+        static let maxReasonLength = 240
+        static let maxPlaintextBytes = 65_536
+        static let maxPublicKeyLength = 4096
+        static let maxPhotoUrlLength = 65_536
+        static let staleRingingTimeoutSeconds: TimeInterval = 60
+    }
+
+    static func userReadableError(_ error: Error) -> String {
+        let nsError = error as NSError
+        Logger(subsystem: "com.aistudio.cipherchat", category: "Auth")
+            .error("userReadableError domain=\(nsError.domain, privacy: .public) code=\(nsError.code) desc=\(nsError.localizedDescription, privacy: .public)")
+        if nsError.domain == FirestoreErrorDomain,
+           let code = FirestoreErrorCode.Code(rawValue: nsError.code) {
+            switch code {
+            case .permissionDenied:
+                return "You do not have permission to perform this action."
+            case .unavailable, .deadlineExceeded:
+                return "Network unavailable. Please check your connection and try again."
+            case .unauthenticated:
+                return "Your session expired. Please sign in again."
+            case .notFound:
+                return "The requested item no longer exists."
+            case .failedPrecondition, .invalidArgument:
+                return "This request could not be completed due to invalid or outdated data."
+            default:
+                return "A server error occurred. Please try again."
+            }
+        }
+        if nsError.domain == AuthErrorDomain {
+            switch nsError.code {
+            case AuthErrorCode.networkError.rawValue:
+                return "[AUTH-FIREBASE-NETWORK] Network error while signing in. Check your connection and try again."
+            case AuthErrorCode.userDisabled.rawValue:
+                return "[AUTH-FIREBASE-DISABLED] This Google account has been disabled in Firebase."
+            case AuthErrorCode.invalidCredential.rawValue, AuthErrorCode.userTokenExpired.rawValue:
+                return "[AUTH-FIREBASE-CREDENTIAL] Google returned an expired or invalid credential. Sign in again."
+            case 17995:
+                return "[AUTH-FIREBASE-INTERNAL] Firebase could not validate this Google credential. Verify the Firebase Google provider, OAuth client ID, and app bundle ID in the Firebase Console."
+            default:
+                return "[AUTH-FIREBASE-\(nsError.code)] Firebase rejected the Google credential."
+            }
+        }
+        if nsError.domain == "CipherChatAuth" {
+            switch nsError.code {
+            case -1: return "[AUTH-CONFIG] Google Sign-In is not configured for this target."
+            case -2: return "[AUTH-PRESENTER] No active app window is available for Google Sign-In."
+            case -3: return "[AUTH-TOKEN] Google completed, but returned no ID token."
+            case -4: return "[AUTH-CALLBACK] The Google callback URL scheme is missing or mismatched."
+            default: return "[AUTH-APP-\(nsError.code)] (nsError.localizedDescription)"
+            }
+        }
+        if nsError.domain == "com.google.GIDSignIn" {
+            if nsError.code == -5 || nsError.localizedDescription.localizedCaseInsensitiveContains("cancel") {
+                return "[AUTH-CANCELLED] Google sign-in was cancelled before returning to the app."
+            }
+            return "[AUTH-GOOGLE-\(nsError.code)] (nsError.localizedDescription)"
+        }
+        if let localized = error as? LocalizedError, let desc = localized.errorDescription, !desc.isEmpty {
+            return desc
+        }
+        return "Something went wrong. Please try again."
+    }
+
+    static func isValidDocumentId(_ id: String) -> Bool {
+        guard !id.isEmpty, id.count <= 128 else { return false }
+        let allowed = CharacterSet(charactersIn: "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789_-")
+        return id.unicodeScalars.allSatisfy { allowed.contains($0) }
+    }
+}
+

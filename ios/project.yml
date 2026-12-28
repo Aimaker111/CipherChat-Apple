@@ -1,0 +1,157 @@
+name: CipherChat
+options:
+  bundleIdPrefix: com.aistudio.cipherchat
+  deploymentTarget:
+    iOS: "16.0"
+    macOS: "14.0"
+  xcodeVersion: "15.4"
+  createIntermediateGroups: true
+
+packages:
+  Firebase:
+    url: https://github.com/firebase/firebase-ios-sdk.git
+    from: "11.0.0"
+  GoogleSignIn:
+    url: https://github.com/google/GoogleSignIn-iOS.git
+    from: "7.1.0"
+
+targets:
+  CipherChat:
+    type: application
+    platform: iOS
+    sources:
+      - path: CipherChat
+        excludes:
+          - Config/GoogleService-Info.plist.example
+          - App/Info.plist
+      - path: ../THIRD_PARTY_NOTICES.md
+        buildPhase: resources
+    info:
+      path: CipherChat/App/Info.plist
+      properties:
+        CFBundleDisplayName: CipherChat
+        GIDClientID: "$(GOOGLE_CLIENT_ID)"
+        CFBundleURLTypes:
+          - CFBundleTypeRole: Editor
+            CFBundleURLSchemes:
+              - "$(GOOGLE_REVERSED_CLIENT_ID)"
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.aistudio.cipherchat.mvqxtp
+        GOOGLE_CLIENT_ID: "587781087534-pjkthunifi8fsirluf8drev1q0d0g0l1.apps.googleusercontent.com"
+        GOOGLE_REVERSED_CLIENT_ID: "com.googleusercontent.apps.587781087534-pjkthunifi8fsirluf8drev1q0d0g0l1"
+        MARKETING_VERSION: "8.0"
+        CURRENT_PROJECT_VERSION: "8"
+        SWIFT_VERSION: "5.9"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        GENERATE_INFOPLIST_FILE: false
+        CODE_SIGN_STYLE: Automatic
+      configs:
+        Debug:
+          ENABLE_TESTABILITY: true
+          SWIFT_OPTIMIZATION_LEVEL: "-Onone"
+    dependencies:
+      - package: Firebase
+        product: FirebaseAuth
+      - package: Firebase
+        product: FirebaseFirestore
+      - package: GoogleSignIn
+        product: GoogleSignIn
+      - package: GoogleSignIn
+        product: GoogleSignInSwift
+
+  CipherChatMac:
+    type: application
+    platform: macOS
+    sources:
+      # Shared business logic, models, config, encryption, theme, and compatible SwiftUI views
+      - path: CipherChat
+        excludes:
+          - Config/GoogleService-Info.plist.example
+          - Config/GoogleService-Info.plist
+          - App/CipherChatApp.swift
+          - App/Info.plist
+          - Assets.xcassets
+          - Services/AuthPresenter_iOS.swift
+          - Views/Home/MainTabView.swift
+          - Views/Login/LoginView.swift
+      # Native macOS app entry point, AppKit Google Sign-In presenter, entitlements, and split-view UI
+      - path: ../macos/CipherChatMac
+        excludes:
+          - Config/GoogleService-Info.plist.example
+          - App/Info.plist
+          - App/CipherChatMac.entitlements
+      - path: ../THIRD_PARTY_NOTICES.md
+        buildPhase: resources
+    info:
+      path: ../macos/CipherChatMac/App/Info.plist
+      properties:
+        CFBundleDisplayName: CipherChat
+        CFBundleURLTypes:
+          - CFBundleTypeRole: Editor
+            CFBundleURLSchemes:
+              - "$(GOOGLE_REVERSED_CLIENT_ID)"
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+    entitlements:
+      path: ../macos/CipherChatMac/App/CipherChatMac.entitlements
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.aistudio.cipherchat.mac
+        GOOGLE_REVERSED_CLIENT_ID: "com.googleusercontent.apps.587781087534-qvudf6hgecfcp7r8log6e3s0dv3j4fdn"
+        MARKETING_VERSION: "8.0"
+        CURRENT_PROJECT_VERSION: "8"
+        SWIFT_VERSION: "5.9"
+        GENERATE_INFOPLIST_FILE: false
+        CODE_SIGN_STYLE: Automatic
+        ENABLE_HARDENED_RUNTIME: true
+      configs:
+        Debug:
+          ENABLE_TESTABILITY: true
+          SWIFT_OPTIMIZATION_LEVEL: "-Onone"
+    dependencies:
+      - package: Firebase
+        product: FirebaseAuth
+      - package: Firebase
+        product: FirebaseFirestore
+      - package: GoogleSignIn
+        product: GoogleSignIn
+      - package: GoogleSignIn
+        product: GoogleSignInSwift
+
+  CipherChatTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: CipherChatTests
+    dependencies:
+      - target: CipherChat
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.aistudio.cipherchat.mvqxtp.tests
+        SWIFT_VERSION: "5.9"
+        GENERATE_INFOPLIST_FILE: true
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/CipherChat.app/CipherChat"
+        BUNDLE_LOADER: "$(TEST_HOST)"
+        SWIFT_ENABLE_EXPLICIT_MODULES: false
+        SWIFT_INCLUDE_PATHS: "$(inherited) $(BUILT_PRODUCTS_DIR)"
+
+  CipherChatMacTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - path: CipherChatTests
+      - path: ../macos/CipherChatMacTests
+    dependencies:
+      - target: CipherChatMac
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.aistudio.cipherchat.mac.tests
+        SWIFT_VERSION: "5.9"
+        GENERATE_INFOPLIST_FILE: true
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/CipherChatMac.app/Contents/MacOS/CipherChatMac"
+        BUNDLE_LOADER: "$(TEST_HOST)"
+        SWIFT_ENABLE_EXPLICIT_MODULES: false
+        SWIFT_INCLUDE_PATHS: "$(inherited) $(BUILT_PRODUCTS_DIR)"

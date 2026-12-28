@@ -1,0 +1,144 @@
+import Foundation
+import FirebaseAuth
+import FirebaseFirestore
+
+/// Centralized Firestore collection names, field names, and validation limits.
+/// Must stay strictly aligned with `firestore.rules`.
+enum FirestoreSchema {
+    enum Collections {
+        static let users = "users"
+        static let privateInfo = "private"
+        static let chats = "chats"
+        static let messages = "messages"
+        static let communities = "communities"
+        static let groups = "groups"
+        static let calls = "calls"
+        static let bannedUsers = "bannedUsers"
+        static let adminAuditLogs = "adminAuditLogs"
+    }
+
+    enum Docs {
+        static let privateInfo = "info"
+    }
+
+    enum Fields {
+        static let uid = "uid"
+        static let displayName = "displayName"
+        static let photoUrl = "photoUrl"
+        static let bio = "bio"
+        static let email = "email"
+        static let emailHash = "emailHash"
+        static let publicKeyBase64 = "publicKeyBase64"
+        static let verified = "verified"
+        static let isOnline = "isOnline"
+        static let lastSeenAt = "lastSeenAt"
+        static let createdAt = "createdAt"
+        static let updatedAt = "updatedAt"
+
+        static let participantUids = "participantUids"
+        static let chatId = "chatId"
+        static let senderId = "senderId"
+        static let senderName = "senderName"
+        static let receiverId = "receiverId"
+        static let ciphertextForSender = "ciphertextForSender"
+        static let ciphertextForReceiver = "ciphertextForReceiver"
+        static let messageType = "messageType"
+        static let lastSenderId = "lastSenderId"
+        static let lastSenderName = "lastSenderName"
+        static let lastReceiverId = "lastReceiverId"
+        static let lastCiphertextForSender = "lastCiphertextForSender"
+        static let lastCiphertextForReceiver = "lastCiphertextForReceiver"
+        static let lastCiphertextsByUid = "lastCiphertextsByUid"
+        static let lastMessageType = "lastMessageType"
+        static let lastMessageAt = "lastMessageAt"
+        static let pinnedMessageId = "pinnedMessageId"
+        static let pinnedByUid = "pinnedByUid"
+        static let pinnedAt = "pinnedAt"
+        static let deletedForUids = "deletedForUids"
+        static let deletedForEveryone = "deletedForEveryone"
+
+        static let name = "name"
+        static let description = "description"
+        static let creatorId = "creatorId"
+        static let memberUids = "memberUids"
+        static let adminUids = "adminUids"
+        static let updatesGroupId = "updatesGroupId"
+        static let communityId = "communityId"
+        static let updatesChannel = "updatesChannel"
+        static let groupId = "groupId"
+        static let ciphertextsByUid = "ciphertextsByUid"
+
+        static let callerId = "callerId"
+        static let calleeId = "calleeId"
+        static let callerName = "callerName"
+        static let calleeName = "calleeName"
+        static let callType = "callType"
+        static let status = "status"
+
+        static let reason = "reason"
+        static let bannedByEmail = "bannedByEmail"
+        static let bannedAt = "bannedAt"
+
+        static let action = "action"
+        static let targetUid = "targetUid"
+        static let adminUid = "adminUid"
+        static let adminEmail = "adminEmail"
+        static let timestamp = "timestamp"
+    }
+
+    enum Limits {
+        static let maxDisplayName = 80
+        static let maxBio = 160
+        static let maxGroupName = 80
+        static let maxGroupDescription = 240
+        static let maxGroupMembers = 100
+        static let maxReasonLength = 240
+        static let maxPlaintextBytes = 65_536
+        static let maxPublicKeyLength = 4096
+        static let maxPhotoUrlLength = 65_536
+        static let staleRingingTimeoutSeconds: TimeInterval = 60
+    }
+
+    static func userReadableError(_ error: Error) -> String {
+        let nsError = error as NSError
+        if nsError.domain == FirestoreErrorDomain,
+           let code = FirestoreErrorCode.Code(rawValue: nsError.code) {
+            switch code {
+            case .permissionDenied:
+                return "You do not have permission to perform this action."
+            case .unavailable, .deadlineExceeded:
+                return "Network unavailable. Please check your connection and try again."
+            case .unauthenticated:
+                return "Your session expired. Please sign in again."
+            case .notFound:
+                return "The requested item no longer exists."
+            case .failedPrecondition, .invalidArgument:
+                return "This request could not be completed due to invalid or outdated data."
+            default:
+                return "A server error occurred. Please try again."
+            }
+        }
+        if nsError.domain == AuthErrorDomain {
+            switch nsError.code {
+            case AuthErrorCode.networkError.rawValue:
+                return "Network error while signing in. Please try again."
+            case AuthErrorCode.userDisabled.rawValue:
+                return "This account has been disabled."
+            case AuthErrorCode.invalidCredential.rawValue, AuthErrorCode.userTokenExpired.rawValue:
+                return "Your sign-in credentials expired. Please sign in again."
+            default:
+                return "Unable to sign in right now. Please try again."
+            }
+        }
+        if let localized = error as? LocalizedError, let desc = localized.errorDescription, !desc.isEmpty {
+            return desc
+        }
+        return "Something went wrong. Please try again."
+    }
+
+    static func isValidDocumentId(_ id: String) -> Bool {
+        guard !id.isEmpty, id.count <= 128 else { return false }
+        let allowed = CharacterSet(charactersIn: "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789_-")
+        return id.unicodeScalars.allSatisfy { allowed.contains($0) }
+    }
+}

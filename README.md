@@ -1,2 +1,3 @@
-# CipherChat-Apple
-CipherChat-Apple
+# CipherChat Apple
+
+Encrypted iOS and macOS CipherChat clients.

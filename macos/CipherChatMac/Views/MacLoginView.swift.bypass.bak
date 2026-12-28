@@ -1,0 +1,103 @@
+import SwiftUI
+
+struct MacLoginView: View {
+    @EnvironmentObject private var appState: AppState
+    @State private var pulse = false
+
+    private var isSigningIn: Bool {
+        if case .signingIn = appState.sessionState { return true }
+        return false
+    }
+
+    var body: some View {
+        let theme = appState.theme
+        ZStack {
+            theme.backgroundGradient.ignoresSafeArea()
+
+            VStack(spacing: 24) {
+                ZStack {
+                    Circle()
+                        .fill(theme.primary.opacity(pulse ? 0.16 : 0.08))
+                        .frame(width: 132, height: 132)
+                        .scaleEffect(pulse ? 1.06 : 0.95)
+                        .animation(.easeInOut(duration: 2.2).repeatForever(autoreverses: true), value: pulse)
+
+                    RoundedRectangle(cornerRadius: 24, style: .continuous)
+                        .fill(theme.accentGradient)
+                        .frame(width: 88, height: 88)
+                        .shadow(color: theme.primary.opacity(0.32), radius: 16, y: 6)
+
+                    Image(systemName: "lock.shield.fill")
+                        .font(.system(size: 40, weight: .semibold))
+                        .foregroundColor(theme.onPrimary)
+                }
+
+                VStack(spacing: 8) {
+                    Text("CipherChat")
+                        .font(.system(size: 32, weight: .bold, design: .rounded))
+                        .foregroundColor(theme.onSurface)
+
+                    Text("Native macOS messaging with CCV2 end-to-end encryption,\ngroups, communities, and signaling-only calls.")
+                        .font(.subheadline)
+                        .multilineTextAlignment(.center)
+                        .foregroundColor(theme.onSurfaceVariant)
+                }
+
+                if let error = appState.activeBannerError {
+                    Text(error)
+                        .font(.footnote)
+                        .foregroundColor(.white)
+                        .padding(12)
+                        .frame(maxWidth: .infinity)
+                        .background(RoundedRectangle(cornerRadius: 12).fill(Color.red.opacity(0.9)))
+                        .accessibilityLabel("Sign in error: \(error)")
+                }
+
+                Button {
+                    Task {
+                        await appState.signInWithGoogle(openAdminIfEligible: appState.openAdminAfterSignIn)
+                    }
+                } label: {
+                    HStack(spacing: 12) {
+                        if isSigningIn {
+                            ProgressView().controlSize(.small).tint(theme.onPrimary)
+                        } else {
+                            Image(systemName: "person.badge.key.fill")
+                        }
+                        Text(appState.openAdminAfterSignIn ? "Sign in as Admin (\(AppConfig.adminEmail))" : "Continue with Google")
+                            .font(.headline)
+                    }
+                    .foregroundColor(theme.onPrimary)
+                    .frame(maxWidth: .infinity, minHeight: 48)
+                    .background(RoundedRectangle(cornerRadius: 14, style: .continuous).fill(theme.accentGradient))
+                }
+                .buttonStyle(.plain)
+                .disabled(isSigningIn)
+                .keyboardShortcut(.return, modifiers: [])
+                .accessibilityIdentifier("google_sign_in_button")
+
+                VStack(spacing: 4) {
+                    Text("Private keys are stored in the \(AppPlatformInfo.keychainName) on this Mac only.")
+                        .font(.caption)
+                        .foregroundColor(theme.onSurfaceVariant)
+                    Text("Note: Cross-platform encryption with Android Tink keys is not yet supported.")
+                        .font(.caption2)
+                        .foregroundColor(theme.onSurfaceVariant)
+                }
+            }
+            .padding(36)
+            .frame(maxWidth: 460)
+            .background(
+                RoundedRectangle(cornerRadius: 24, style: .continuous)
+                    .fill(theme.cardSurface)
+                    .shadow(color: Color.black.opacity(theme.isDark ? 0.45 : 0.14), radius: 26, y: 10)
+            )
+            .overlay(
+                RoundedRectangle(cornerRadius: 24, style: .continuous)
+                    .stroke(theme.divider, lineWidth: 1)
+            )
+            .padding(24)
+        }
+        .onAppear { pulse = true }
+    }
+}
